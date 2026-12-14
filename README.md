@@ -1,3 +1,7 @@
+
+<img width="1420" height="586" alt="Captura de pantalla 2026-12-14 a las 12 22 47 p  m" src="https://github.com/user-attachments/assets/8ce990bb-1c2b-4002-a3a7-4d42b0e6d66b" />
+
+
 # Analizador de CVs
 
 Aplicación en Streamlit que evalúa currículums en PDF frente a la descripción de un puesto, usando LangChain y el modelo `gpt-4o-mini` de OpenAI.
